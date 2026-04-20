@@ -1,0 +1,7 @@
+weights/
+models/
+data/
+data/
+*.pt
+*.bin
+venv/

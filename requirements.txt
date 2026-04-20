@@ -1,0 +1,13 @@
+llama-cpp-python
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+pandas
+pdf2image
+pytesseract
+transformers 
+torch 
+torchvision 
+pdf2image 
+pillow
